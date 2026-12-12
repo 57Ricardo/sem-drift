@@ -2464,6 +2464,15 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 <style id="sd-type">
 .text-label-sm { font-size: 1rem; line-height: 1.25; letter-spacing: normal; }
 </style>
+<style id="sd-top-cta">
+@media (max-width: 767px) {
+  .sd-top-cta { padding: 6px 10px; gap: 4px; }
+  .sd-top-cta .material-symbols-outlined { font-size: 20px; }
+}
+@media (max-width: 359px) {
+  .sd-top-cta .material-symbols-outlined { display: none; }
+}
+</style>
 </head>
 <body class="antialiased min-h-screen flex flex-col font-body-md text-body-md selection:bg-primary-container selection:text-on-primary-container" style="background:#131313;">
 <!-- TopNavBar - Harmonized with SCREEN_91 -->
@@ -2480,8 +2489,8 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
   </div>
   <!-- CTA direita -->
   <div class="flex items-center gap-2 lg:gap-3 shrink-0 ml-auto md:ml-0">
-    <a class="hidden md:inline-flex font-bold py-2 px-3 lg:px-6 rounded-full transition-colors items-center gap-2 text-sm lg:text-base whitespace-nowrap" href="https://p.wallapop.com/p/441510329" rel="noopener noreferrer" style="background-color:#01D1C1;color:white;" target="_blank"><span class="material-symbols-outlined">shopping_cart</span><span class="flex flex-col items-center leading-tight">Loja<span style="font-size:9px;font-weight:400;opacity:0.75;align-self:flex-end;">Wallapop</span></span></a>
-    <a class="hidden md:inline-flex font-bold py-2 px-3 lg:px-6 rounded-full transition-colors items-center gap-2 text-sm lg:text-base whitespace-nowrap" href="https://www.instagram.com/semdrift_pt/" style="background-color:#E4405F;color:white;" target="_blank"><span class="material-symbols-outlined">photo_camera</span><span class="flex flex-col items-end leading-tight">Contacte-me<span style="font-size:9px;font-weight:400;opacity:0.75;">no Instagram</span></span></a>
+    <a class="sd-top-cta inline-flex font-bold py-2 px-3 lg:px-6 rounded-full transition-colors items-center gap-2 text-sm lg:text-base whitespace-nowrap" href="https://p.wallapop.com/p/441510329" rel="noopener noreferrer" style="background-color:#01D1C1;color:white;" target="_blank"><span class="material-symbols-outlined">shopping_cart</span><span class="flex flex-col items-center leading-tight">Loja<span style="font-size:9px;font-weight:400;opacity:0.75;align-self:flex-end;">Wallapop</span></span></a>
+    <a class="sd-top-cta inline-flex font-bold py-2 px-3 lg:px-6 rounded-full transition-colors items-center gap-2 text-sm lg:text-base whitespace-nowrap" href="https://www.instagram.com/semdrift_pt/" style="background-color:#E4405F;color:white;" target="_blank"><span class="material-symbols-outlined">photo_camera</span><span class="flex flex-col items-end leading-tight">Contacte-me<span style="font-size:9px;font-weight:400;opacity:0.75;">no Instagram</span></span></a>
   </div>
 </div>
 </nav>
@@ -2767,14 +2776,6 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 <a class="flex-1 flex flex-col items-center justify-center text-on-surface-variant/60 active:bg-surface-bright transition-all duration-300 ease-in-out py-1 rounded-xl min-w-0" href="faq.html">
 <span class="material-symbols-outlined mb-0.5" style="font-size:22px;">help</span>
 <span class="font-label-sm text-[9px] uppercase tracking-tighter">F.A.Q.</span>
-</a>
-<a class="flex-1 flex flex-col items-center justify-center text-on-surface-variant/60 active:bg-surface-bright transition-all duration-300 ease-in-out py-1 rounded-xl min-w-0" href="https://p.wallapop.com/p/441510329" target="_blank">
-<span class="material-symbols-outlined mb-0.5" style="font-size:22px;">shopping_bag</span>
-<span class="font-label-sm text-[9px] uppercase tracking-tighter">Loja</span>
-</a>
-<a class="flex-1 flex flex-col items-center justify-center text-on-surface-variant/60 active:bg-surface-bright transition-all duration-300 ease-in-out py-1 rounded-xl min-w-0" href="https://www.instagram.com/semdrift_pt/" target="_blank">
-<span class="material-symbols-outlined mb-0.5" style="font-size:22px;">photo_camera</span>
-<span class="font-label-sm text-[9px] uppercase tracking-tighter">Insta</span>
 </a>
 </div>
 </nav>
