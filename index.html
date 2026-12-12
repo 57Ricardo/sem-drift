@@ -2448,6 +2448,9 @@ video {
   pointer-events: none;
 }
 </style>
+<style id="sd-a11y">
+img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -3px; }
+</style>
 </head>
 <body class="antialiased min-h-screen flex flex-col font-body-md text-body-md selection:bg-primary-container selection:text-on-primary-container" style="background:#131313;">
 <!-- TopNavBar - Harmonized with SCREEN_91 -->
@@ -2536,22 +2539,22 @@ video {
 </div>
 <div class="grid grid-cols-6 grid-rows-6 gap-3 h-[400px] md:h-[500px] w-full">
 <div class="col-span-3 row-span-4 rounded-2xl overflow-hidden glass-panel border border-white/10 group">
-<img alt="DualSense Detail" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://www.semdrift.pt/media/index/roxodestaque.webp"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
+<img tabindex="0" role="button" alt="DualSense Detail" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://www.semdrift.pt/media/index/roxodestaque.webp"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
 </div>
 <div class="col-span-3 row-span-2 rounded-2xl overflow-hidden glass-panel border border-white/10 group">
-<img alt="DualSense Front" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" style="object-position:center 30%;" src="https://www.semdrift.pt/media/index/cimadireita.webp" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
+<img tabindex="0" role="button" alt="DualSense Front" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" style="object-position:center 30%;" src="https://www.semdrift.pt/media/index/cimadireita.webp" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
 </div>
 <div class="col-span-3 row-span-2 rounded-2xl overflow-hidden glass-panel border border-white/10 group">
-<img alt="Custom Controllers" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" style="object-position:center center;" src="https://www.semdrift.pt/media/index/direita%20centro.webp" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
+<img tabindex="0" role="button" alt="Custom Controllers" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" style="object-position:center center;" src="https://www.semdrift.pt/media/index/direita%20centro.webp" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
 </div>
 <div class="col-span-2 row-span-2 rounded-2xl overflow-hidden glass-panel border border-white/10 group">
-<img alt="TMR Sensors" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://www.semdrift.pt/media/index/baixoesquerda.webp"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
+<img tabindex="0" role="button" alt="TMR Sensors" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://www.semdrift.pt/media/index/baixoesquerda.webp"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
 </div>
 <div class="col-span-2 row-span-2 rounded-2xl overflow-hidden glass-panel border border-white/10 group">
-<img alt="Controller Back" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://www.semdrift.pt/media/index/baixocentro.webp"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
+<img tabindex="0" role="button" alt="Controller Back" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://www.semdrift.pt/media/index/baixocentro.webp"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
 </div>
 <div class="col-span-2 row-span-2 rounded-2xl overflow-hidden glass-panel border border-white/10 group">
-<img alt="Camo DualSense" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://www.semdrift.pt/media/index/baixodireita.webp"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
+<img tabindex="0" role="button" alt="Camo DualSense" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://www.semdrift.pt/media/index/baixodireita.webp"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
 </div>
 </div>
 <div style="display:flex; justify-content:flex-end; align-items:flex-end; padding: 8px 0 0 0;">
@@ -2588,7 +2591,7 @@ video {
 </div>
 </div>
 <div class="flex-1 w-full self-stretch relative overflow-hidden group" style="aspect-ratio:4/3; min-height:250px;">
-<img alt="Wallapop Store Preview" class="w-full h-full object-contain opacity-70 group-hover:scale-105 transition-transform duration-[2s]" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)"  src="https://www.semdrift.pt/media/index/wallapop-store-photo.webp">
+<img tabindex="0" role="button" alt="Wallapop Store Preview" class="w-full h-full object-contain opacity-70 group-hover:scale-105 transition-transform duration-[2s]" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)"  src="https://www.semdrift.pt/media/index/wallapop-store-photo.webp">
 
 
 </div>
@@ -2663,8 +2666,8 @@ video {
 </div>
 <div class="glass-panel rounded-xl accent-border-tertiary bg-surface-container-low/30 hover:bg-surface-container-high/40 transition-all duration-300 group border-t border-r border-b border-white/5 relative overflow-hidden h-32">
 <div class="absolute inset-0 grid grid-cols-2 gap-1">
-<img alt="Avaliações 5 estrelas" class="w-full h-full object-cover" src="https://www.semdrift.pt/media/index/feedback/wallapop.jpg" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)"/>
-<img alt="Perfil 96 opiniões 5 estrelas" class="w-full h-full object-cover" src="https://www.semdrift.pt/media/index/feedback/vinted.jpg" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)"/>
+<img tabindex="0" role="button" alt="Avaliações 5 estrelas" class="w-full h-full object-cover" src="https://www.semdrift.pt/media/index/feedback/wallapop.jpg" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)"/>
+<img tabindex="0" role="button" alt="Perfil 96 opiniões 5 estrelas" class="w-full h-full object-cover" src="https://www.semdrift.pt/media/index/feedback/vinted.jpg" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)"/>
 </div>
 </div>
 </div>
@@ -2762,5 +2765,14 @@ video {
     if (e.key === 'ArrowRight') sdLbNav(1);
   });
 })();
+</script>
+<script>
+// Teclado: Enter ou Espaço ampliam a imagem focada
+document.addEventListener('keydown', function(e) {
+  if (e.key !== 'Enter' && e.key !== ' ') return;
+  if (!e.target.matches('img[role="button"]')) return;
+  e.preventDefault();
+  if (!e.repeat) e.target.click();
+});
 </script>
 </body></html>

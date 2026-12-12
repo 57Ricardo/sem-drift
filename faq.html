@@ -2579,6 +2579,14 @@ video {
         .faq-page .faq-subtitle { color: #aaa !important; }
     </style>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🕹️</text></svg>"/>
+<style id="sd-a11y">
+img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -3px; }
+</style>
+<style id="sd-faq-icon">
+.faq-answer img[role="button"] { visibility: hidden; transition: visibility 0s 0.35s; }
+.faq-item.open .faq-answer img[role="button"] { visibility: visible; transition: none; }
+.faq-icon.material-symbols-outlined { width: 36px; height: 36px; flex-shrink: 0; border-radius: 50%; background-color: #4a4a4a; display: inline-flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 600; }
+</style>
 </head>
 <body class="faq-page antialiased min-h-screen flex flex-col font-body-md text-body-md selection:bg-primary-container selection:text-on-primary-container pt-16" style="background:#000;">
 
@@ -2619,7 +2627,7 @@ video {
 
     <!-- Item 1 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">1. O que é o stick drift e porque acontece?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2648,7 +2656,7 @@ video {
 
     <!-- Item 2 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">2. Os joysticks TMR eliminam completamente o drift? Têm algum inconveniente?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2659,7 +2667,7 @@ video {
 
     <!-- Item 3 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">3. Os joysticks novos alteram a sensibilidade ou o comportamento do comando?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2670,7 +2678,7 @@ video {
 
     <!-- Item 4 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">4. Os joysticks TMR têm menos input lag?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2681,7 +2689,7 @@ video {
 
     <!-- Item 5 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">5. Vale a pena trocar para TMR mesmo sem drift?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2692,7 +2700,7 @@ video {
 
     <!-- Item 6 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">6. Quanto tempo demora a instalação de joysticks? Inclui calibração? O comando é testado?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2703,7 +2711,7 @@ video {
 
     <!-- Item 7 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">7. É feita limpeza interna durante a instalação?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2714,7 +2722,7 @@ video {
 
     <!-- Item 8 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">8. O que acontece se o comando tiver mais problemas além do drift?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2725,7 +2733,7 @@ video {
 
     <!-- Item 9 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">9. O que está incluído no serviço de Limpeza &amp; Manutenção?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2736,7 +2744,7 @@ video {
 
     <!-- Item 10 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">10. Que comandos aceitas?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2747,7 +2755,7 @@ video {
 
     <!-- Item 11 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">11. Posso enviar o meu comando por transportadora?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2758,7 +2766,7 @@ video {
 
     <!-- Item 12 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">12. O que são os Clicky Triggers? Vale a pena instalar?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2777,7 +2785,7 @@ video {
 
     <!-- Item 13 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">13. Os paddles funcionam em qualquer jogo?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2788,7 +2796,7 @@ video {
 
     <!-- Item 14 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">14. Fazes comandos totalmente personalizados?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2797,27 +2805,27 @@ video {
         <div class="pb-6 mt-1 flex flex-col gap-3">
           <!-- Row 1: full width dramatic shot -->
           <div class="rounded-xl overflow-hidden" style="aspect-ratio:16/9; width:100%;">
-            <img src="https://www.semdrift.pt/media/faq/14-linha1.webp" alt="DualSense personalizado branco e vermelho" data-lb="1" style="width:100%;height:100%;object-fit:cover;cursor:zoom-in;" onclick="sdLightbox(this)"/>
+            <img tabindex="0" role="button" src="https://www.semdrift.pt/media/faq/14-linha1.webp" alt="DualSense personalizado branco e vermelho" data-lb="1" style="width:100%;height:100%;object-fit:cover;cursor:zoom-in;" onclick="sdLightbox(this)"/>
           </div>
           <!-- Row 2: two landscape photos -->
           <div class="grid grid-cols-2 gap-3">
             <div class="rounded-xl overflow-hidden" style="height:180px;">
-              <img src="https://www.semdrift.pt/media/faq/14-linha2pos1.webp" alt="DualSense branco e Edge personalizados" class="w-full h-full object-cover"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
+              <img tabindex="0" role="button" src="https://www.semdrift.pt/media/faq/14-linha2pos1.webp" alt="DualSense branco e Edge personalizados" class="w-full h-full object-cover"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
             </div>
             <div class="rounded-xl overflow-hidden" style="height:180px;">
-              <img src="https://www.semdrift.pt/media/faq/14-linha2pos2.webp" alt="DS4 preto personalizado" class="w-full h-full object-cover" style="object-position:center 40%;"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
+              <img tabindex="0" role="button" src="https://www.semdrift.pt/media/faq/14-linha2pos2.webp" alt="DS4 preto personalizado" class="w-full h-full object-cover" style="object-position:center 40%;"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
             </div>
           </div>
           <!-- Row 3: pile (full) + blue DS4 + blue DS5 -->
           <div class="grid grid-cols-3 gap-3 items-stretch">
             <div class="rounded-xl overflow-hidden flex items-center justify-center" style="background:#0a0a0a; min-height:180px;">
-              <img src="https://www.semdrift.pt/media/faq/14-linha3pos1.webp" alt="Vários comandos personalizados" style="width:100%;height:100%;object-fit:contain;max-height:220px;"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
+              <img tabindex="0" role="button" src="https://www.semdrift.pt/media/faq/14-linha3pos1.webp" alt="Vários comandos personalizados" style="width:100%;height:100%;object-fit:contain;max-height:220px;"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
             </div>
             <div class="rounded-xl overflow-hidden" style="min-height:180px;">
-              <img src="https://www.semdrift.pt/media/faq/14-linha3pos2.webp" alt="DS4 azul transparente" class="w-full h-full object-cover" style="object-position:center center;"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
+              <img tabindex="0" role="button" src="https://www.semdrift.pt/media/faq/14-linha3pos2.webp" alt="DS4 azul transparente" class="w-full h-full object-cover" style="object-position:center center;"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
             </div>
             <div class="rounded-xl overflow-hidden" style="min-height:180px;">
-              <img src="https://www.semdrift.pt/media/faq/14-linha3pos3.webp" alt="DualSense azul com joystick TMR" class="w-full h-full object-cover"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
+              <img tabindex="0" role="button" src="https://www.semdrift.pt/media/faq/14-linha3pos3.webp" alt="DualSense azul com joystick TMR" class="w-full h-full object-cover"/ data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)">
             </div>
           </div>
         </div>      </div>
@@ -2825,7 +2833,7 @@ video {
 
     <!-- Item 15 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">15. Como faço uma build personalizada?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2836,7 +2844,7 @@ video {
 
     <!-- Item 16 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">16. Posso comprar um comando já modificado?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2847,7 +2855,7 @@ video {
 
     <!-- Item 17 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">17. Existe garantia no serviço?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2858,7 +2866,7 @@ video {
 
     <!-- Item 18 -->
     <div class="faq-item px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">18. A reparação anula a garantia da Sony?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2869,7 +2877,7 @@ video {
 
     <!-- Item 19 -->
     <div class="faq-item border-b-0 px-6 md:px-8">
-      <button class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
+      <button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between py-5 text-left gap-4">
         <span class="faq-title font-semibold text-base md:text-lg leading-snug">19. Tenho desconto na compra de peças na eXtremeRate?</span>
         <span class="material-symbols-outlined faq-icon shrink-0" style="color:#01D1C1;">add</span>
       </button>
@@ -2933,9 +2941,11 @@ document.addEventListener('DOMContentLoaded', function() {
             var isOpen = item.classList.contains('open');
             document.querySelectorAll('.faq-item').forEach(function(i) {
                 i.classList.remove('open');
+                i.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
             });
             if (!isOpen) {
                 item.classList.add('open');
+                trigger.setAttribute('aria-expanded', 'true');
             }
         });
     });
@@ -3001,6 +3011,15 @@ document.addEventListener('DOMContentLoaded', function() {
     if (e.key === 'ArrowRight') sdLbNav(1);
   });
 })();
+</script>
+<script>
+// Teclado: Enter ou Espaço ampliam a imagem focada
+document.addEventListener('keydown', function(e) {
+  if (e.key !== 'Enter' && e.key !== ' ') return;
+  if (!e.target.matches('img[role="button"]')) return;
+  e.preventDefault();
+  if (!e.repeat) e.target.click();
+});
 </script>
 </body>
 </html>

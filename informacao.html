@@ -2412,6 +2412,9 @@ video {
         }
     </style>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🕹️</text></svg>"/>
+<style id="sd-a11y">
+img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -3px; }
+</style>
 </head>
 <body class="antialiased min-h-screen flex flex-col font-body-md text-body-md selection:bg-primary-container selection:text-on-primary-container pt-16" style="background:#131313;">
 <!-- TopNavBar -->
@@ -2459,15 +2462,15 @@ video {
 <p class="text-on-surface-variant leading-relaxed">Vantagem competitiva, input mais rápido e material mais duradouro. Escolha a variante:</p>
 <ul class="space-y-3 list-none mt-1">
 <li class="flex items-center gap-3">
-<img alt="Clicky nos gatilhos traseiros" class="w-16 h-16 object-cover rounded-lg shrink-0 border border-white/10" style="cursor:zoom-in;" onclick="sdLbSimpleOpen(this, event)" src="https://www.semdrift.pt/media/servicos/clicky/gatilhos.webp"/>
+<img tabindex="0" role="button" alt="Clicky nos gatilhos traseiros" class="w-16 h-16 object-cover rounded-lg shrink-0 border border-white/10" style="cursor:zoom-in;" onclick="sdLbSimpleOpen(this, event)" src="https://www.semdrift.pt/media/servicos/clicky/gatilhos.webp"/>
 <span class="flex gap-2"><span class="text-secondary font-bold">•</span><span class="text-on-surface-variant">Nos gatilhos ou botões traseiros (L1 / L2 / R1 / R2)</span></span>
 </li>
 <li class="flex items-center gap-3">
-<img alt="Clicky nos botões frontais" class="w-16 h-16 object-cover rounded-lg shrink-0 border border-white/10" style="cursor:zoom-in;" onclick="sdLbSimpleOpen(this, event)" src="https://www.semdrift.pt/media/servicos/clicky/face.webp"/>
+<img tabindex="0" role="button" alt="Clicky nos botões frontais" class="w-16 h-16 object-cover rounded-lg shrink-0 border border-white/10" style="cursor:zoom-in;" onclick="sdLbSimpleOpen(this, event)" src="https://www.semdrift.pt/media/servicos/clicky/face.webp"/>
 <span class="flex gap-2"><span class="text-secondary font-bold">•</span><span class="text-on-surface-variant">Nos botões frontais (quadrado, triângulo, círculo, seta para cima, etc.)</span></span>
 </li>
 <li class="flex items-center gap-3">
-<img alt="Full Clicky" class="w-16 h-16 object-cover rounded-lg shrink-0 border border-white/10" style="cursor:zoom-in;" onclick="sdLbSimpleOpen(this, event)" src="https://www.semdrift.pt/media/servicos/clicky/full.webp"/>
+<img tabindex="0" role="button" alt="Full Clicky" class="w-16 h-16 object-cover rounded-lg shrink-0 border border-white/10" style="cursor:zoom-in;" onclick="sdLbSimpleOpen(this, event)" src="https://www.semdrift.pt/media/servicos/clicky/full.webp"/>
 <span class="flex gap-2"><span class="text-secondary font-bold">•</span><span class="text-on-surface-variant">Full Clicky — inclui todas as teclas das duas versões anteriores</span></span>
 </li>
 </ul>
@@ -2488,10 +2491,10 @@ video {
 <li class="flex gap-2"><span class="text-secondary font-bold">•</span><span class="text-on-surface-variant">Com grip ou com textura pele de pêssego</span></li>
 </ul>
 <div class="flex flex-wrap gap-3 mt-2">
-<img alt="PS4" class="w-20 h-20 object-cover rounded-lg shrink-0 border border-white/10" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/ps4.webp"/>
-<img alt="Rise4" class="w-20 h-20 object-cover rounded-lg shrink-0 border border-white/10" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/rise4.webp"/>
-<img alt="Rise4 Plus Max" class="w-20 h-20 object-cover rounded-lg shrink-0 border border-white/10" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/rise4plusmax.webp"/>
-<img alt="Spark" class="w-20 h-20 object-cover rounded-lg shrink-0 border border-white/10" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/spark.webp"/>
+<img tabindex="0" role="button" alt="PS4" class="w-20 h-20 object-cover rounded-lg shrink-0 border border-white/10" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/ps4.webp"/>
+<img tabindex="0" role="button" alt="Rise4" class="w-20 h-20 object-cover rounded-lg shrink-0 border border-white/10" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/rise4.webp"/>
+<img tabindex="0" role="button" alt="Rise4 Plus Max" class="w-20 h-20 object-cover rounded-lg shrink-0 border border-white/10" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/rise4plusmax.webp"/>
+<img tabindex="0" role="button" alt="Spark" class="w-20 h-20 object-cover rounded-lg shrink-0 border border-white/10" data-lb="1" style="cursor:zoom-in;" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/spark.webp"/>
 </div>
 </div>
 
@@ -2591,11 +2594,11 @@ video {
 <div class="hidden lg:block lg:w-1/3 shrink-0"></div>
 <div class="hidden lg:block w-px shrink-0"></div>
 <div class="flex flex-wrap gap-3 lg:w-2/3" data-lb>
-<img alt="Limpeza Xbox" class="w-20 h-20 md:w-24 md:h-24 object-cover rounded-lg shrink-0 border border-white/10 cursor-pointer hover:opacity-80 transition-opacity" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/limpezas/1-%20xbox.webp"/>
-<img alt="Limpeza Switch Pro" class="w-20 h-20 md:w-24 md:h-24 object-cover rounded-lg shrink-0 border border-white/10 cursor-pointer hover:opacity-80 transition-opacity" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/limpezas/2-%20switch%20pro.webp"/>
-<img alt="Limpeza DualSense" class="w-20 h-20 md:w-24 md:h-24 object-cover rounded-lg shrink-0 border border-white/10 cursor-pointer hover:opacity-80 transition-opacity" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/limpezas/3-%20dualsense.webp"/>
-<img alt="Limpeza Frente" class="w-20 h-20 md:w-24 md:h-24 object-cover rounded-lg shrink-0 border border-white/10 cursor-pointer hover:opacity-80 transition-opacity" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/limpezas/4-%20Frente.webp"/>
-<img alt="Limpeza Trás" class="w-20 h-20 md:w-24 md:h-24 object-cover rounded-lg shrink-0 border border-white/10 cursor-pointer hover:opacity-80 transition-opacity" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/limpezas/5-%20tras.webp"/>
+<img tabindex="0" role="button" alt="Limpeza Xbox" class="w-20 h-20 md:w-24 md:h-24 object-cover rounded-lg shrink-0 border border-white/10 cursor-pointer hover:opacity-80 transition-opacity" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/limpezas/1-%20xbox.webp"/>
+<img tabindex="0" role="button" alt="Limpeza Switch Pro" class="w-20 h-20 md:w-24 md:h-24 object-cover rounded-lg shrink-0 border border-white/10 cursor-pointer hover:opacity-80 transition-opacity" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/limpezas/2-%20switch%20pro.webp"/>
+<img tabindex="0" role="button" alt="Limpeza DualSense" class="w-20 h-20 md:w-24 md:h-24 object-cover rounded-lg shrink-0 border border-white/10 cursor-pointer hover:opacity-80 transition-opacity" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/limpezas/3-%20dualsense.webp"/>
+<img tabindex="0" role="button" alt="Limpeza Frente" class="w-20 h-20 md:w-24 md:h-24 object-cover rounded-lg shrink-0 border border-white/10 cursor-pointer hover:opacity-80 transition-opacity" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/limpezas/4-%20Frente.webp"/>
+<img tabindex="0" role="button" alt="Limpeza Trás" class="w-20 h-20 md:w-24 md:h-24 object-cover rounded-lg shrink-0 border border-white/10 cursor-pointer hover:opacity-80 transition-opacity" onclick="sdLightbox(this)" src="https://www.semdrift.pt/media/servicos/limpezas/5-%20tras.webp"/>
 </div>
 </div>
 <div class="absolute -bottom-12 -right-12 w-64 h-64 bg-secondary/5 rounded-full blur-3xl -z-10 group-hover:bg-secondary/10 transition-colors duration-700"></div>
@@ -2745,4 +2748,13 @@ document.addEventListener('keydown', function(e) {
 </script>
 
 
+<script>
+// Teclado: Enter ou Espaço ampliam a imagem focada
+document.addEventListener('keydown', function(e) {
+  if (e.key !== 'Enter' && e.key !== ' ') return;
+  if (!e.target.matches('img[role="button"]')) return;
+  e.preventDefault();
+  if (!e.repeat) e.target.click();
+});
+</script>
 </body></html>
