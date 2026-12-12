@@ -2425,6 +2425,14 @@ video {
         .animate-scroll {
             animation: scroll-left 40s linear infinite;
         }
+        .animate-scroll.is-playing { animation-play-state: running; }
+        .animate-scroll.is-paused { animation-play-state: paused; }
+        @media (prefers-reduced-motion: reduce) {
+            .animate-scroll:not(.is-playing) { animation-play-state: paused; }
+        }
+        .sd-carousel-toggle { display: block; margin: 0 0 8px auto; padding: 4px 12px; border-radius: 9999px; border: 1px solid rgb(255 255 255 / 0.1); background-color: rgb(255 255 255 / 0.05); color: rgb(203 195 217 / 0.8); font-size: 12px; line-height: 16px; }
+        .sd-carousel-toggle:hover { color: #e5e2e1; border-color: rgb(255 255 255 / 0.25); }
+        .sd-carousel-toggle:focus-visible { outline: 2px solid #01D1C1; outline-offset: 2px; }
         .fade-edges {
             mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
             -webkit-mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
@@ -2598,6 +2606,7 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 </div>
 </div>
 <!-- Infinite Carousel Section -->
+<button type="button" id="sd-carousel-toggle" class="sd-carousel-toggle" aria-label="Pausar carrossel" aria-pressed="false" aria-controls="sd-carousel-track">&#9208;&#xFE0E; Pausar</button>
 <div class="carousel-container mb-6 overflow-hidden fade-edges relative w-full">
 <div id="sd-carousel-track" class="flex gap-4 animate-scroll w-max">
 <!-- Set 1 — o JS duplica automaticamente para o loop infinito -->
@@ -2774,5 +2783,29 @@ document.addEventListener('keydown', function(e) {
   e.preventDefault();
   if (!e.repeat) e.target.click();
 });
+</script>
+<script>
+// Botão Pausar / Retomar do carrossel
+(function(){
+  var track = document.getElementById('sd-carousel-track');
+  var btn = document.getElementById('sd-carousel-toggle');
+  if (!track || !btn) return;
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var choice = null; // null = o utilizador ainda não escolheu
+  function isPaused() { return choice === null ? reduced.matches : choice; }
+  function render() {
+    var paused = isPaused();
+    btn.setAttribute('aria-pressed', String(paused));
+    btn.textContent = paused ? '\u25B6\uFE0E Retomar' : '\u23F8\uFE0E Pausar';
+  }
+  btn.addEventListener('click', function() {
+    choice = !isPaused();
+    track.classList.toggle('is-paused', choice);
+    track.classList.toggle('is-playing', !choice);
+    render();
+  });
+  if (reduced.addEventListener) reduced.addEventListener('change', render);
+  render();
+})();
 </script>
 </body></html>
