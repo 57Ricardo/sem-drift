@@ -2452,7 +2452,7 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 <!-- Main Content -->
 <main class="flex-grow pt-16 pb-20 md:pb-4 max-w-container-max mx-auto px-4 md:px-8 flex flex-col">
 <!-- MODS & UPGRADES Section -->
-<section class="mb-4 bg-surface-container-lowest rounded-2xl p-8 border border-white/5 shadow-2xl relative overflow-hidden group bg-cover bg-top min-h-[500px] flex items-start" style="background-image: url('https://www.semdrift.pt/media/servicos/fundo%20spark.webp');" style="cursor:zoom-in;" onclick="sdLightboxBg(this, event)">
+<section class="mb-4 bg-surface-container-lowest rounded-2xl p-8 border border-white/5 shadow-2xl relative overflow-hidden group bg-cover bg-top min-h-[500px] flex items-start" style="background-image: url('https://www.semdrift.pt/media/servicos/fundo%20spark.webp');" onclick="sdLightboxBg(this, event)">
 <div class="absolute inset-0 bg-black/50 z-0"></div>
 <div class="absolute top-0 right-0 w-32 h-32 bg-secondary/10 rounded-bl-full z-10 group-hover:bg-secondary/20 transition-colors"></div>
 <div class="relative z-20 w-full">
@@ -2470,7 +2470,7 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 <div class="glass-panel flex flex-col gap-3 p-5 rounded-xl shadow-md border-white/5" onclick="event.stopPropagation()">
 <div class="flex items-center gap-2">
 <span class="material-symbols-outlined text-secondary text-2xl">mouse</span>
-<h4 class="font-label-sm text-xl font-bold uppercase tracking-wider text-on-surface">Clicky</h4>
+<h2 class="font-label-sm text-xl font-bold uppercase tracking-wider text-on-surface">Clicky</h2>
 </div>
 <p class="text-on-surface-variant leading-relaxed">Vantagem competitiva, input mais rápido e material mais duradouro. Escolha a variante:</p>
 <ul class="space-y-3 list-none mt-1">
@@ -2492,7 +2492,7 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 <div class="glass-panel flex flex-col gap-3 p-5 rounded-xl shadow-md border-white/5" onclick="event.stopPropagation()">
 <div class="flex items-center gap-2">
 <span class="material-symbols-outlined text-secondary text-2xl">swords</span>
-<h4 class="font-label-sm text-xl font-bold uppercase tracking-wider text-on-surface">Paddles Traseiros</h4>
+<h2 class="font-label-sm text-xl font-bold uppercase tracking-wider text-on-surface">Paddles Traseiros</h2>
 </div>
 <p class="text-on-surface-variant leading-relaxed">Atribuição programável de teclas ao seu gosto. Algumas variantes não são compatíveis entre si:</p>
 <ul class="space-y-1.5 list-none mt-1">
@@ -2514,7 +2514,7 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 <div class="glass-panel flex flex-col gap-3 p-5 rounded-xl shadow-md border-white/5" onclick="event.stopPropagation()">
 <div class="flex items-center gap-2">
 <span class="material-symbols-outlined text-secondary text-2xl">palette</span>
-<h4 class="font-label-sm text-xl font-bold uppercase tracking-wider text-on-surface">Trocas de Shells</h4>
+<h2 class="font-label-sm text-xl font-bold uppercase tracking-wider text-on-surface">Trocas de Shells</h2>
 </div>
 <ul class="space-y-1.5 list-none mt-1">
 <li class="flex gap-2"><span class="text-secondary font-bold">•</span><span class="text-on-surface-variant">Capas com textura pele de pêssego</span></li>
@@ -2546,7 +2546,7 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3 mb-4">
 <div class="flex items-center gap-3">
 <span class="material-symbols-outlined text-4xl text-primary">rebase_edit</span>
-<h3 class="font-headline-lg text-2xl md:text-3xl font-bold text-primary">Instalação de Joysticks</h3>
+<h2 class="font-headline-lg text-2xl md:text-3xl font-bold text-primary">Instalação de Joysticks</h2>
 </div>
 <a class="inline-flex bg-primary text-on-primary font-bold py-3 px-6 rounded-xl hover:bg-primary-fixed transition-all items-center gap-2 group shadow-md text-base w-fit shrink-0 relative z-20" href="joysticks.html">
                             Ver detalhes
@@ -2565,7 +2565,7 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 <div class="lg:w-1/3 flex flex-col">
 <div class="flex items-center gap-4 mb-4">
 <span class="material-symbols-outlined text-secondary text-4xl drop-shadow-[0_0_10px_rgba(255,184,102,0.4)]">cleaning_services</span>
-<h3 class="font-headline-lg text-2xl md:text-3xl font-bold text-secondary">Limpeza &amp; Manutenção</h3>
+<h2 class="font-headline-lg text-2xl md:text-3xl font-bold text-secondary">Limpeza &amp; Manutenção</h2>
 </div>
 <p class="text-on-surface-variant text-lg leading-relaxed">Serviço de manutenção preventiva e recuperação do comando, focado na fiabilidade e longevidade dos componentes.</p>
 </div>
@@ -2672,11 +2672,6 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
     lb.style.display = 'flex';
   }
 
-  window.sdLightboxCard = function(card) {
-    // Find img inside the card
-    var img = card.querySelector('img');
-    if (img) sdLightbox(img);
-  };
   window.sdLightbox = function(img) {
     imgs = Array.from(document.querySelectorAll('[data-lb] img, img[data-lb]'));
     var idx = imgs.indexOf(img);
@@ -2716,7 +2711,6 @@ window.sdLightboxBg = function(el, evt) {
   var match = style.match(/url\(["']?([^"')]+)["']?\)/);
   if (match) {
     var fakeImg = { src: match[1], alt: 'MODS & Upgrades' };
-    var allImgs = Array.from(document.querySelectorAll('[onclick="sdLightbox(this)"]'));
     // Open lightbox directly
     var lbImg = document.getElementById('sd-lightbox-img');
     var counter = document.getElementById('sd-lb-counter');

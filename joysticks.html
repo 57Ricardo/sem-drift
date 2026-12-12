@@ -2427,37 +2427,8 @@ video {
             border-left: 4px solid #00daf3;
         }
 
-        /* Carousel Animation Styles */
-        @keyframes scroll-left {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-        }
-        .animate-scroll {
-            animation: scroll-left 40s linear infinite;
-        }
-        .fade-edges {
-            mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
-            -webkit-mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
-        }
     </style>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🕹️</text></svg>"/>
-<style id="cta-pulse">
-@keyframes ping-cta {
-  0%    { transform: scale(1);    opacity: 0.6; }
-  70%   { transform: scale(1.45); opacity: 0; }
-  100%  { transform: scale(1.45); opacity: 0; }
-}
-.cta-pulse-wrap { position: relative; display: inline-flex; }
-.cta-pulse-wrap::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: 0.5rem;
-  background: rgba(1, 209, 193, 0.45);
-  animation: ping-cta 2.8s ease-out infinite;
-  pointer-events: none;
-}
-</style>
 <style id="sd-a11y">
 img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -3px; }
 </style>
@@ -2508,16 +2479,16 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 </div>
 <p class="text-on-surface leading-relaxed md:text-lg mb-2">Substituição dos joysticks originais por tecnologia magnética Hall Effect ou TMR, com instalação profissional e calibração avançada de nível competitivo.</p>
 <div class="space-y-6 border-t border-white/10 pt-6">
-<h4 class="text-secondary font-bold text-sm uppercase tracking-widest flex items-center gap-2">
+<h2 class="text-secondary font-bold text-sm uppercase tracking-widest flex items-center gap-2">
 <span class="w-8 h-px bg-secondary/30"></span>
                                 COMPARATIVO DE TECNOLOGIAS
-                            </h4>
+                            </h2>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
 <!-- Card: Originais -->
 <div class="bg-surface-container-low/60 backdrop-blur-sm p-6 rounded-xl border border-white/5 transition-all hover:border-white/20">
 <div class="flex items-center gap-3 mb-5">
 <span class="material-symbols-outlined text-3xl text-orange-400">joystick</span>
-<h5 class="text-on-surface font-bold text-lg">Originais</h5>
+<h3 class="text-on-surface font-bold text-lg">Originais</h3>
 </div>
 <ul class="space-y-3 text-sm text-on-surface-variant">
 <li class="flex items-start gap-2"><span class="text-green-500 font-bold">✔</span> <span class="">Sensibilidade ao toque familiar</span></li>
@@ -2526,7 +2497,7 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 </div>
 <!-- Card: Hall Effect -->
 <div class="bg-surface-container-low/60 backdrop-blur-sm p-6 rounded-xl border border-primary/20 shadow-[0_0_15px_rgba(207,188,255,0.05)] transition-all hover:border-primary/40">
-<div class="flex items-center gap-3 mb-5"><span class="text-3xl">🧲</span><h5 class="text-primary font-bold text-lg">Hall Effect</h5></div>
+<div class="flex items-center gap-3 mb-5"><span class="text-3xl">🧲</span><h3 class="text-primary font-bold text-lg">Hall Effect</h3></div>
 <ul class="space-y-3 text-sm text-on-surface-variant">
 <li class="flex items-start gap-2"><span class="text-green-500 font-bold">✔</span> <span class="">Sem contacto físico interno</span></li>
 <li class="flex items-start gap-2"><span class="text-green-500 font-bold">✔</span> <span class="">Melhor durabilidade</span></li>
@@ -2535,10 +2506,10 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 </div>
 <!-- Card: TMR (Highlighted) -->
 <div class="bg-surface-container/40 backdrop-blur-md p-6 rounded-xl border-2 border-tertiary shadow-[0_0_25px_rgba(0,218,243,0.2)] transition-all relative overflow-hidden scale-[1.02] z-10">
-<div class="absolute -top-1 -right-1 bg-tertiary text-on-tertiary px-3 py-1 text-[10px] font-bold uppercase rounded-bl-lg tracking-tighter">Mais Avançado</div>
+<div class="absolute -top-1 -right-1 bg-tertiary text-on-tertiary px-3 py-1 text-[11px] font-bold uppercase rounded-bl-lg tracking-tighter">Mais Avançado</div>
 <div class="flex items-center gap-3 mb-5">
 <span class="material-symbols-outlined text-3xl text-tertiary drop-shadow-[0_0_8px_rgba(0,218,243,0.5)]">bolt</span>
-<h5 class="text-tertiary font-bold text-lg drop-shadow-[0_0_5px_rgba(0,218,243,0.3)]">TMR</h5>
+<h3 class="text-tertiary font-bold text-lg drop-shadow-[0_0_5px_rgba(0,218,243,0.3)]">TMR</h3>
 </div>
 <ul class="space-y-3 text-sm text-on-surface">
 <li class="flex items-start gap-2"><span class="text-green-400 font-bold">✔</span> <span class="font-medium">Sem contacto físico interno</span></li>
@@ -2597,7 +2568,7 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 <td class="p-4 text-on-surface">Por vezes apresentam um ligeiro input lag.</td>
 </tr>
 <tr class="border-b align-top" style="background:rgba(1,209,193,0.06);border-color:rgba(1,209,193,0.25);">
-<td class="p-4"><div class="joy-thumb-wrap"><img loading="lazy" decoding="async" tabindex="0" role="button" src="https://www.semdrift.pt/media/joysticks/2favor_union_tmr.webp" alt="Joystick Favor Union" data-lb="1" onclick="sdLightbox(this)" class="rounded-lg shrink-0" style="cursor:zoom-in;height:110px;width:auto;max-width:160px;object-fit:contain;"/><div class="joy-name flex items-center gap-2" style="white-space:nowrap;"><span class="font-bold text-on-surface tracking-tight">Favor Union</span><span class="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded-full w-fit" style="background:rgba(1,209,193,0.15);color:#01D1C1;border:1px solid rgba(1,209,193,0.3);"><span class="material-symbols-outlined" style="font-size:12px;">recommend</span>Recomendado</span></div></div></td>
+<td class="p-4"><div class="joy-thumb-wrap"><img loading="lazy" decoding="async" tabindex="0" role="button" src="https://www.semdrift.pt/media/joysticks/2favor_union_tmr.webp" alt="Joystick Favor Union" data-lb="1" onclick="sdLightbox(this)" class="rounded-lg shrink-0" style="cursor:zoom-in;height:110px;width:auto;max-width:160px;object-fit:contain;"/><div class="joy-name flex items-center gap-2" style="white-space:nowrap;"><span class="font-bold text-on-surface tracking-tight">Favor Union</span><span class="inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wide px-2 py-0.5 rounded-full w-fit" style="background:rgba(1,209,193,0.15);color:#01D1C1;border:1px solid rgba(1,209,193,0.3);"><span class="material-symbols-outlined" style="font-size:12px;">recommend</span>Recomendado</span></div></div></td>
 <td class="p-4"><span class="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-0.5 rounded-full whitespace-nowrap" style="color:rgb(0 218 243);border:1px solid currentColor;"><span class="material-symbols-outlined" style="font-size:14px;">bolt</span>TMR</span></td>
 <td class="p-4 text-on-surface">~80 gf <span class="text-on-surface-variant/50 text-xs">(indicativo)</span></td>
 <td class="p-4 text-on-surface">Equilibrada a firme; excelente retorno ao centro.</td>
@@ -2645,9 +2616,9 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 </div>
 </div>
 <div class="grid grid-cols-2 gap-2 text-xs">
-<div><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Força</span><span class="text-on-surface">~60–80 gf</span></div>
-<div><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Perfil</span><span class="text-on-surface">Padrão Sony/Xbox; leve e familiar</span></div>
-<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Progressão</span><span class="text-on-surface">Progressiva Tradicional. Leve no centro com aumento gradual da rigidez. O desgaste do carvão e das hastes plásticas torna-o mais "solto" com o tempo.</span></div>
+<div><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Força</span><span class="text-on-surface">~60–80 gf</span></div>
+<div><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Perfil</span><span class="text-on-surface">Padrão Sony/Xbox; leve e familiar</span></div>
+<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Progressão</span><span class="text-on-surface">Progressiva Tradicional. Leve no centro com aumento gradual da rigidez. O desgaste do carvão e das hastes plásticas torna-o mais "solto" com o tempo.</span></div>
 </div>
 </div>
 
@@ -2661,10 +2632,10 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 </div>
 </div>
 <div class="grid grid-cols-2 gap-2 text-xs">
-<div><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Força</span><span class="text-on-surface">~80 ou 120 gf</span></div>
-<div><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Perfil</span><span class="text-on-surface">Mais Firme / Rígido</span></div>
-<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Progressão</span><span class="text-on-surface">Exponencial/Aguda. Barreira inicial firme ao sair do centro, com aumento rápido de dureza perto do anel exterior.</span></div>
-<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Nota</span><span class="text-on-surface">Por vezes apresentam um ligeiro input lag.</span></div>
+<div><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Força</span><span class="text-on-surface">~80 ou 120 gf</span></div>
+<div><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Perfil</span><span class="text-on-surface">Mais Firme / Rígido</span></div>
+<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Progressão</span><span class="text-on-surface">Exponencial/Aguda. Barreira inicial firme ao sair do centro, com aumento rápido de dureza perto do anel exterior.</span></div>
+<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Nota</span><span class="text-on-surface">Por vezes apresentam um ligeiro input lag.</span></div>
 </div>
 </div>
 
@@ -2676,14 +2647,14 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 <span class="font-bold text-on-surface text-base block">Favor Union</span>
 <div class="flex flex-wrap items-center gap-1.5 mt-1">
 <span class="inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded-full" style="color:rgb(0 218 243);border:1px solid currentColor;"><span class="material-symbols-outlined" style="font-size:13px;">bolt</span>TMR</span>
-<span class="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded-full" style="background:rgba(1,209,193,0.15);color:#01D1C1;border:1px solid rgba(1,209,193,0.3);"><span class="material-symbols-outlined" style="font-size:12px;">recommend</span>Recomendado</span>
+<span class="inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wide px-2 py-0.5 rounded-full" style="background:rgba(1,209,193,0.15);color:#01D1C1;border:1px solid rgba(1,209,193,0.3);"><span class="material-symbols-outlined" style="font-size:12px;">recommend</span>Recomendado</span>
 </div>
 </div>
 </div>
 <div class="grid grid-cols-2 gap-2 text-xs">
-<div><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Força</span><span class="text-on-surface">~80 gf</span></div>
-<div><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Perfil</span><span class="text-on-surface">Equilibrada a firme; excelente retorno ao centro</span></div>
-<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Progressão</span><span class="text-on-surface">Linear e Suave. Copia fielmente o chassi tradicional. Transição muito gradual, sem saltos de força percetíveis.</span></div>
+<div><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Força</span><span class="text-on-surface">~80 gf</span></div>
+<div><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Perfil</span><span class="text-on-surface">Equilibrada a firme; excelente retorno ao centro</span></div>
+<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Progressão</span><span class="text-on-surface">Linear e Suave. Copia fielmente o chassi tradicional. Transição muito gradual, sem saltos de força percetíveis.</span></div>
 <div class="col-span-2"><span class="font-semibold" style="color:#01D1C1;">A minha recomendação</span></div>
 </div>
 </div>
@@ -2698,10 +2669,10 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 </div>
 </div>
 <div class="grid grid-cols-2 gap-2 text-xs">
-<div><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Força</span><span class="text-on-surface">~65–70 gf</span></div>
-<div><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Perfil</span><span class="text-on-surface">Firme e resistente; mais pesado que o original</span></div>
-<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Progressão</span><span class="text-on-surface">Quase Linear (Fluida). "Arranque" leve ao sair do centro, com rigidez subtil e uniforme no final do curso.</span></div>
-<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Nota</span><span class="text-on-surface">Mesma fábrica e componentes que os Gulikit, mas sem as capas premium.</span></div>
+<div><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Força</span><span class="text-on-surface">~65–70 gf</span></div>
+<div><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Perfil</span><span class="text-on-surface">Firme e resistente; mais pesado que o original</span></div>
+<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Progressão</span><span class="text-on-surface">Quase Linear (Fluida). "Arranque" leve ao sair do centro, com rigidez subtil e uniforme no final do curso.</span></div>
+<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Nota</span><span class="text-on-surface">Mesma fábrica e componentes que os Gulikit, mas sem as capas premium.</span></div>
 </div>
 </div>
 
@@ -2715,10 +2686,10 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 </div>
 </div>
 <div class="grid grid-cols-2 gap-2 text-xs">
-<div><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Força</span><span class="text-on-surface">~65–70 gf</span></div>
-<div><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Perfil</span><span class="text-on-surface">Firme e resistente; mais pesado que o original</span></div>
-<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Progressão</span><span class="text-on-surface">Quase Linear (Fluida). "Arranque" leve ao sair do centro, com rigidez subtil e uniforme no final do curso.</span></div>
-<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Nota</span><span class="text-on-surface">Com as capas premium.</span></div>
+<div><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Força</span><span class="text-on-surface">~65–70 gf</span></div>
+<div><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Perfil</span><span class="text-on-surface">Firme e resistente; mais pesado que o original</span></div>
+<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Progressão</span><span class="text-on-surface">Quase Linear (Fluida). "Arranque" leve ao sair do centro, com rigidez subtil e uniforme no final do curso.</span></div>
+<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Nota</span><span class="text-on-surface">Com as capas premium.</span></div>
 </div>
 </div>
 
@@ -2732,10 +2703,10 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 </div>
 </div>
 <div class="grid grid-cols-2 gap-2 text-xs">
-<div><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Força</span><span class="text-on-surface">~40–100 gf</span></div>
-<div><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Perfil</span><span class="text-on-surface">Personalizável via rotação mecânica</span></div>
-<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Progressão</span><span class="text-on-surface">Muito Acentuada (Variável). Devido ao parafuso de pré-tensionamento, quanto mais apertado, mais rígida e abrupta a resistência no limite.</span></div>
-<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[10px] font-label-sm block">Nota</span><span class="text-on-surface">Inclui um conjunto de capas de diferentes alturas.</span></div>
+<div><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Força</span><span class="text-on-surface">~40–100 gf</span></div>
+<div><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Perfil</span><span class="text-on-surface">Personalizável via rotação mecânica</span></div>
+<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Progressão</span><span class="text-on-surface">Muito Acentuada (Variável). Devido ao parafuso de pré-tensionamento, quanto mais apertado, mais rígida e abrupta a resistência no limite.</span></div>
+<div class="col-span-2"><span class="text-on-surface-variant/60 uppercase text-[11px] font-label-sm block">Nota</span><span class="text-on-surface">Inclui um conjunto de capas de diferentes alturas.</span></div>
 </div>
 </div>
 
@@ -2754,7 +2725,7 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 <!-- Processo Técnico -->
 <section class="mt-8 md:mt-10">
 <div class="glass-panel rounded-2xl p-6 md:p-8 relative overflow-hidden bg-black border-white/10">
-<div class="flex items-center gap-3 mb-2"><span class="material-symbols-outlined text-4xl text-tertiary">rebase_edit</span><h3 class="font-headline-lg text-3xl font-bold text-tertiary">Processo técnico completo</h3></div><p class="text-on-surface-variant mb-6">Instalação de joysticks (cerca de 2 horas)</p><div class="grid grid-cols-1 md:grid-cols-2 gap-4"><div class="glass-panel rounded-xl overflow-hidden relative border group border-white/10 bg-surface-dim h-[255px]" style="cursor:zoom-in;" onclick="sdLightbox(this.querySelector('img'))"><img loading="lazy" decoding="async" tabindex="0" role="button" alt="Desmontagem" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60" src="https://www.semdrift.pt/media/joysticks/desmontagem.webp" data-lb="1" style="" onclick="sdLightbox(this)"><div class="absolute inset-0 p-6 flex flex-col bg-gradient-to-t from-background/90 via-background/40 to-transparent justify-start pt-5"><span class="font-label-sm text-lg text-secondary block mb-2 uppercase font-bold">Fase 1 (Desmontagem)</span><ul class="text-on-surface text-base md:text-lg space-y-1 font-medium"><li class="">- abertura e remoção segura dos componentes</li><li class="">- inspeção e limpeza da board</li></ul></div></div><div class="glass-panel rounded-xl overflow-hidden relative border group border-white/10 bg-surface-dim h-[255px]" style="cursor:zoom-in;" onclick="sdLightbox(this.querySelector('img'))"><img loading="lazy" decoding="async" tabindex="0" role="button" alt="Soldadura" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60" src="https://www.semdrift.pt/media/joysticks/soldadura.webp" data-lb="1" style="" onclick="sdLightbox(this)"><div class="absolute inset-0 p-6 flex flex-col bg-gradient-to-t from-background/90 via-background/40 to-transparent justify-start pt-5"><span class="font-label-sm text-lg text-tertiary block mb-2 uppercase font-bold">Fase 2 (Soldadura)</span><ul class="text-on-surface text-base md:text-lg space-y-1 font-medium"><li class="">- remoção dos joysticks originais</li><li class="">- limpeza dos pontos de soldadura</li><li class="">- instalação dos novos joysticks</li></ul></div></div><div class="glass-panel rounded-xl overflow-hidden relative border group border-white/10 bg-surface-dim h-[255px]" style="cursor:zoom-in;" onclick="sdLightbox(this.querySelector('img'))"><img loading="lazy" decoding="async" tabindex="0" role="button" alt="Calibração" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60" src="https://www.semdrift.pt/media/joysticks/calibracao.webp" data-lb="1" style="" onclick="sdLightbox(this)"><div class="absolute inset-0 p-6 flex flex-col bg-gradient-to-t from-background/90 via-background/40 to-transparent justify-start pt-5"><span class="font-label-sm text-lg text-primary block mb-2 uppercase font-bold">Fase 3 (Calibração)</span><ul class="text-on-surface text-base md:text-lg space-y-1 font-medium"><li class="">- ajuste da circularidade</li><li class="">- otimização da zona centro</li><li class="">- compensação de flutuações dos eixos</li><li class="">- ajuste fino para a melhor experiência</li></ul></div></div><div class="glass-panel rounded-xl overflow-hidden relative border group border-white/10 bg-surface-dim h-[255px]" style="cursor:zoom-in;" onclick="sdLightbox(this.querySelector('img'))"><img loading="lazy" decoding="async" tabindex="0" role="button" alt="Testes" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60" src="https://www.semdrift.pt/media/joysticks/testes.webp" data-lb="1" style="" onclick="sdLightbox(this)"><div class="absolute inset-0 p-6 flex flex-col bg-gradient-to-t from-background/90 via-background/40 to-transparent justify-start pt-5"><span class="font-label-sm text-lg text-secondary block mb-1 uppercase font-bold">Fase 4 (Testes)</span><ul class="text-on-surface text-base md:text-lg space-y-1 font-medium"><li class="">- verificação de todos os botões e triggers</li><li class="">- testes em software e jogos</li><li class="">- confirmação da calibração</li></ul><p class="font-label-sm text-xs text-on-surface-variant/80 mt-2 italic leading-tight">(Autonomia da bateria pode variar conforme desgaste normal.)</p></div></div></div>
+<div class="flex items-center gap-3 mb-2"><span class="material-symbols-outlined text-4xl text-tertiary">rebase_edit</span><h2 class="font-headline-lg text-3xl font-bold text-tertiary">Processo técnico completo</h2></div><p class="text-on-surface-variant mb-6">Instalação de joysticks (cerca de 2 horas)</p><div class="grid grid-cols-1 md:grid-cols-2 gap-4"><div class="glass-panel rounded-xl overflow-hidden relative border group border-white/10 bg-surface-dim h-[255px]" style="cursor:zoom-in;" onclick="sdLightbox(this.querySelector('img'))"><img loading="lazy" decoding="async" tabindex="0" role="button" alt="Desmontagem" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60" src="https://www.semdrift.pt/media/joysticks/desmontagem.webp" data-lb="1" style="" onclick="sdLightbox(this)"><div class="absolute inset-0 p-6 flex flex-col bg-gradient-to-t from-background/90 via-background/40 to-transparent justify-start pt-5"><span class="font-label-sm text-lg text-secondary block mb-2 uppercase font-bold">Fase 1 (Desmontagem)</span><ul class="text-on-surface text-base md:text-lg space-y-1 font-medium"><li class="">- abertura e remoção segura dos componentes</li><li class="">- inspeção e limpeza da board</li></ul></div></div><div class="glass-panel rounded-xl overflow-hidden relative border group border-white/10 bg-surface-dim h-[255px]" style="cursor:zoom-in;" onclick="sdLightbox(this.querySelector('img'))"><img loading="lazy" decoding="async" tabindex="0" role="button" alt="Soldadura" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60" src="https://www.semdrift.pt/media/joysticks/soldadura.webp" data-lb="1" style="" onclick="sdLightbox(this)"><div class="absolute inset-0 p-6 flex flex-col bg-gradient-to-t from-background/90 via-background/40 to-transparent justify-start pt-5"><span class="font-label-sm text-lg text-tertiary block mb-2 uppercase font-bold">Fase 2 (Soldadura)</span><ul class="text-on-surface text-base md:text-lg space-y-1 font-medium"><li class="">- remoção dos joysticks originais</li><li class="">- limpeza dos pontos de soldadura</li><li class="">- instalação dos novos joysticks</li></ul></div></div><div class="glass-panel rounded-xl overflow-hidden relative border group border-white/10 bg-surface-dim h-[255px]" style="cursor:zoom-in;" onclick="sdLightbox(this.querySelector('img'))"><img loading="lazy" decoding="async" tabindex="0" role="button" alt="Calibração" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60" src="https://www.semdrift.pt/media/joysticks/calibracao.webp" data-lb="1" style="" onclick="sdLightbox(this)"><div class="absolute inset-0 p-6 flex flex-col bg-gradient-to-t from-background/90 via-background/40 to-transparent justify-start pt-5"><span class="font-label-sm text-lg text-primary block mb-2 uppercase font-bold">Fase 3 (Calibração)</span><ul class="text-on-surface text-base md:text-lg space-y-1 font-medium"><li class="">- ajuste da circularidade</li><li class="">- otimização da zona centro</li><li class="">- compensação de flutuações dos eixos</li><li class="">- ajuste fino para a melhor experiência</li></ul></div></div><div class="glass-panel rounded-xl overflow-hidden relative border group border-white/10 bg-surface-dim h-[255px]" style="cursor:zoom-in;" onclick="sdLightbox(this.querySelector('img'))"><img loading="lazy" decoding="async" tabindex="0" role="button" alt="Testes" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60" src="https://www.semdrift.pt/media/joysticks/testes.webp" data-lb="1" style="" onclick="sdLightbox(this)"><div class="absolute inset-0 p-6 flex flex-col bg-gradient-to-t from-background/90 via-background/40 to-transparent justify-start pt-5"><span class="font-label-sm text-lg text-secondary block mb-1 uppercase font-bold">Fase 4 (Testes)</span><ul class="text-on-surface text-base md:text-lg space-y-1 font-medium"><li class="">- verificação de todos os botões e triggers</li><li class="">- testes em software e jogos</li><li class="">- confirmação da calibração</li></ul><p class="font-label-sm text-xs text-on-surface-variant/80 mt-2 italic leading-tight">(Autonomia da bateria pode variar conforme desgaste normal.)</p></div></div></div>
 </div>
 </section>
 
