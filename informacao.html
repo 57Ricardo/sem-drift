@@ -2436,7 +2436,7 @@ video {
 <!-- Main Content -->
 <main class="flex-grow pt-16 pb-20 md:pb-4 max-w-container-max mx-auto px-4 md:px-8 flex flex-col">
 <!-- MODS & UPGRADES Section -->
-<section class="mb-4 bg-surface-container-lowest rounded-2xl p-8 border border-white/5 shadow-2xl relative overflow-hidden group bg-cover bg-top min-h-[500px] flex items-start" style="background-image: url('https://www.semdrift.pt/media/servicos/fundo%20spark.jpg');" style="cursor:zoom-in;" onclick="sdLightboxBg(this)">
+<section class="mb-4 bg-surface-container-lowest rounded-2xl p-8 border border-white/5 shadow-2xl relative overflow-hidden group bg-cover bg-top min-h-[500px] flex items-start" style="background-image: url('https://www.semdrift.pt/media/servicos/fundo%20spark.jpg');" style="cursor:zoom-in;" onclick="sdLightboxBg(this, event)">
 <div class="absolute inset-0 bg-black/50 z-0"></div>
 <div class="absolute top-0 right-0 w-32 h-32 bg-secondary/10 rounded-bl-full z-10 group-hover:bg-secondary/20 transition-colors"></div>
 <div class="relative z-20 w-full">
@@ -2701,7 +2701,9 @@ video {
 </script>
 <script>
 // Get the base64 src from MODS background
-window.sdLightboxBg = function(el) {
+window.sdLightboxBg = function(el, evt) {
+  // Só abre a foto ao clicar na própria imagem, não em botões, links, vídeos ou cartões
+  if (evt && evt.target && evt.target.closest('a, button, video, .glass-panel')) return;
   var style = el.style.backgroundImage || window.getComputedStyle(el).backgroundImage;
   var match = style.match(/url\(["']?([^"')]+)["']?\)/);
   if (match) {
