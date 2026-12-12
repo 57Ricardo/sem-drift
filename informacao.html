@@ -2422,6 +2422,7 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 @media (max-width: 767px) {
   .sd-top-cta { padding: 6px 10px; gap: 4px; }
   .sd-top-cta .material-symbols-outlined { font-size: 20px; }
+  .sd-top-cta span span { font-size: 11px !important; }
 }
 @media (max-width: 359px) {
   .sd-top-cta .material-symbols-outlined { display: none; }
@@ -2622,19 +2623,19 @@ img[role="button"]:focus-visible { outline: 3px solid #01D1C1; outline-offset: -
 <div class="flex items-center h-16 px-1 pb-safe">
 <a class="flex-1 flex flex-col items-center justify-center text-on-surface-variant/60 active:bg-surface-bright transition-all duration-300 ease-in-out py-1 rounded-xl min-w-0" href="index.html">
 <span class="material-symbols-outlined mb-0.5" style="font-size:22px;">home</span>
-<span class="font-label-sm text-[9px] uppercase tracking-tighter">Início</span>
+<span class="font-label-sm text-[11px] uppercase tracking-tighter">Início</span>
 </a>
 <a class="flex-1 flex flex-col items-center justify-center text-on-surface-variant/60 active:bg-surface-bright transition-all duration-300 ease-in-out py-1 rounded-xl min-w-0" href="joysticks.html">
 <span class="material-symbols-outlined mb-0.5" style="font-size:22px;">gps_fixed</span>
-<span class="font-label-sm text-[9px] uppercase tracking-tighter">Joysticks</span>
+<span class="font-label-sm text-[11px] uppercase tracking-tighter">Joysticks</span>
 </a>
 <a class="flex-1 flex flex-col items-center justify-center text-tertiary bg-tertiary-container/20 rounded-xl py-1 transition-all duration-300 ease-in-out min-w-0" href="informacao.html">
 <span class="material-symbols-outlined mb-0.5" style="font-size:22px;font-variation-settings: 'FILL' 1;">info</span>
-<span class="font-label-sm text-[9px] uppercase tracking-tighter text-tertiary font-bold">Serviços</span>
+<span class="font-label-sm text-[11px] uppercase tracking-tighter text-tertiary font-bold">Serviços</span>
 </a>
 <a class="flex-1 flex flex-col items-center justify-center text-on-surface-variant/60 active:bg-surface-bright transition-all duration-300 ease-in-out py-1 rounded-xl min-w-0" href="faq.html">
 <span class="material-symbols-outlined mb-0.5" style="font-size:22px;">help</span>
-<span class="font-label-sm text-[9px] uppercase tracking-tighter">F.A.Q.</span>
+<span class="font-label-sm text-[11px] uppercase tracking-tighter">F.A.Q.</span>
 </a>
 </div>
 </nav>
@@ -2780,6 +2781,14 @@ document.addEventListener('keydown', function(e) {
       if (open) lb.querySelector('button').focus();
       else if (opener) opener.focus({ preventScroll: true });
     }).observe(lb, { attributes: true, attributeFilter: ['style'] });
+    // Mantém o Tab dentro da janela aberta
+    document.addEventListener('keydown', function(e) {
+      if (e.key !== 'Tab' || lb.style.display === 'none') return;
+      var b = Array.from(lb.querySelectorAll('button'));
+      var i = b.indexOf(document.activeElement);
+      e.preventDefault();
+      b[i === -1 ? 0 : (i + (e.shiftKey ? b.length - 1 : 1)) % b.length].focus();
+    });
   });
 })();
 </script>
